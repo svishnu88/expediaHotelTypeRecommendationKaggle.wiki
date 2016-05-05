@@ -7,6 +7,7 @@ It is a classification problem as in user will book the hotel or not and cluster
 Target Column : hotel_cluster
 
 Modelling techniques that can be implemented:
+
 1. K-means Clustering : We can give top 5 hotel cluster for each search query
 2. Naive-Base Classification : We can give top 5 hotel cluster for each search query
 3. K-Nearest Neighbor Algorithm : We can give top 5 hotel cluster for each search query
